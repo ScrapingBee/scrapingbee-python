@@ -363,7 +363,7 @@ Endpoint-specific:
 | `query` | string | search | **Required.** Search terms. |
 | `product_id` | string | product | **Required.** Walmart product ID. |
 | `fulfillment_speed` | string | search | `today`, `tomorrow`, `2_days` or `anytime`. |
-| `fulfillment_type` | string | search | `in_store`. |
+| `fulfillment_type` | string | search | `in_store` (requires `store_id`) or `delivery` (requires `delivery_zip`). |
 | `min_price` / `max_price` | int | search | Price filters (whole numbers only; `400` if `min_price > max_price`). |
 | `sort_by` | string | search | `price_low`, `price_high`, `best_seller` or `best_match` (default `best_match`). |
 | `start_page` | int | search | First page to fetch (`>= 1`, default 1). |
